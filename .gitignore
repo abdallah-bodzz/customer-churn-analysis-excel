@@ -1,0 +1,11 @@
+# Excel files
+*.xlsx
+
+# Power BI files
+*.pbix
+*.pbix.bak
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
