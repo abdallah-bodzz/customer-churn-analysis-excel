@@ -1,6 +1,3 @@
-# Excel files
-*.xlsx
-
 # Power BI files
 *.pbix
 *.pbix.bak
